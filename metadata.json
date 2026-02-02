@@ -1,0 +1,5 @@
+{
+  "name": "Mahjong Match Master",
+  "description": "A 3D Mahjong tile-matching game with collection boxes and a level editor.",
+  "requestFramePermissions": []
+}
